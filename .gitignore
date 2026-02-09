@@ -1,0 +1,15 @@
+# Gradle build files
+/build/
+.gradle/
+
+# IDE files
+/.idea/
+/*.iml
+*.class
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
